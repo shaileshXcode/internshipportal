@@ -1,0 +1,8 @@
+/* 
+  Styles are now handled entirely by Tailwind CSS utilities in index.html and app.js 
+  using the <style type="text/tailwindcss"> block and the brand color configuration.
+*/
+body {
+    /* Prevent scrollbar layout shift */
+    overflow-y: scroll;
+}
